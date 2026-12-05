@@ -7,8 +7,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
+    background-color: #F8F1ED;
+    color: #3D2525;
     line-height: 1.6;
 }
 
@@ -22,7 +22,7 @@ h1 {
     text-align: center;
     font-size: 36px;
     margin-bottom: 40px;
-    color: #222;
+    color: #800020;
 }
 
 .card-grid {
@@ -32,16 +32,17 @@ h1 {
 }
 
 .card {
-    background-color: #ffffff;
+    background-color: #FFFFFF;
     padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-radius: 15px;
+    border: 1px solid #E8CFC5;
+    box-shadow: 0 4px 15px rgba(128, 0, 32, 0.10);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 25px rgba(128, 0, 32, 0.18);
 }
 
 .card-icon {
@@ -52,20 +53,20 @@ h1 {
 .card h2 {
     font-size: 22px;
     margin-bottom: 12px;
-    color: #222;
+    color: #800020;
 }
 
 .card p {
     font-size: 15px;
-    color: #666;
+    color: #765C55;
     margin-bottom: 20px;
 }
 
 .card a {
     display: inline-block;
     text-decoration: none;
-    color: #ffffff;
-    background-color: #4a6cf7;
+    color: #FFFFFF;
+    background-color: #800020;
     padding: 10px 18px;
     border-radius: 6px;
     font-size: 14px;
@@ -73,7 +74,7 @@ h1 {
 }
 
 .card a:hover {
-    background-color: #304dcc;
+    background-color: #A52A2A;
 }
 
 @media (max-width: 768px) {
